@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Arrays</title>
+</head>
+<body>
+
+    <h2>JavaScript Arrays</h2>
+
+    <script>
+        let fruits = ["Apple", "Banana", "Orange"];
+
+        document.write("<h3>Original Array:</h3>");
+        document.write(fruits + "<br>");
+        document.write("<br>First Fruit: " + fruits[0]);
+        document.write("<br>Second Fruit: " + fruits[1]);
+        fruits.push("Mango");
+
+        document.write("<h3>After Adding:</h3>");
+        document.write(fruits);
+        fruits.pop();
+
+        document.write("<h3>After Removing:</h3>");
+        document.write(fruits);
+       
+        document.write("<h3>Array Length:</h3>");
+        document.write(fruits.length);
+    </script>
+
+</body>
+</html>
